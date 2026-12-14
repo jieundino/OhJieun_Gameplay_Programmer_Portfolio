@@ -1,8 +1,8 @@
-# 오지은 | AI Game Maker — 게임 개발·AI 협업 포트폴리오
+# 오지은 | Gameplay Programmer
 
-**Unity/C# · AI 보조 개발 · QA**
+**Unity/C# · 게임 플레이 시스템 · AI 보조 개발**
 
-> [지원용 Notion 포트폴리오](https://rich-ulna-bb7.notion.site/AI-Game-Maker-Portfolio-2026-AI-41cdb6505b7c804dab74fba580f52a40) · [기존 코드 포트폴리오](https://github.com/jieundino/OhJieun_Game-Programmer_Source-Code-Portfolio)
+> [Notion 포트폴리오](https://app.notion.com/p/a5cdb6505b7c8384866b0146f6e5171a)
 
 ## 우선 볼 프로젝트
 
