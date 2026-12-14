@@ -161,3 +161,12 @@ SOSkill
 - `MiniGame4Manager.cs`: 터치 유지, 진행도 변화와 랜덤 방해
 - `PlayerController.cs`: 모바일 입력과 이동 처리
 - `ScrollingBackground.cs`: 달리기 상태와 배경 이동 연결
+
+---
+
+## 개발 도구 및 서비스 통합 자료
+
+아래 두 프로젝트는 Unity C# 소스코드 목록과 구분합니다.
+
+- [Unity QA Companion](./03_Technical_Notes/06_UnityQACompanion_AI_Workflow.md): QA 흐름 및 데이터 검증 규칙, [별도 웹 도구 저장소](https://github.com/jieundino/Unity-QA-Companion).
+- [읽어볼래](./03_Technical_Notes/07_Readable_Service_Integration.md): PM·데이터 정제·Azure VM 배포 및 통합 검증 사례. 팀 코드는 포함하지 않았습니다.
