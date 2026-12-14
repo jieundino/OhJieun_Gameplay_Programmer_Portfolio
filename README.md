@@ -4,7 +4,7 @@
 
 Unity/C#으로 퍼즐 입력과 판정, 상태 관리, 데이터 기반 이벤트, 저장·복원 시스템을 개발하고 팀 게임 두 편의 출시를 경험했습니다. 최근에는 AI 코딩 도구를 활용한 전투 스킬 프로토타입과 QA 도구를 제작하고, AI 서비스의 데이터 정제 및 배포를 담당했습니다.
 
-[Notion 포트폴리오](https://app.notion.com/p/a5cdb6505b7c8384866b0146f6e5171a) · [프로젝트별 기여 범위](./01_Project_Contribution.md) · [소스코드 인덱스](./02_SourceCode_Index.md)
+[Notion 포트폴리오](https://rich-ulna-bb7.notion.site/Gameplay-Programmer-Portfolio-a5cdb6505b7c8384866b0146f6e5171a) · [프로젝트별 기여 범위](./01_Project_Contribution.md) · [소스코드 인덱스](./02_SourceCode_Index.md)
 
 ## 게임 개발
 
