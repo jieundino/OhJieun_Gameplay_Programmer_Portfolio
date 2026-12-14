@@ -1,6 +1,6 @@
 # 프로젝트 기여 범위 및 코드 소유권
 
-본 문서는 개인 및 공동개발 프로젝트에서 지원자가 담당한 범위, 제출 코드의 소유권과 협업 경계를 정리한 문서입니다.
+개인 및 팀 프로젝트에서 제가 담당한 작업, 공개한 코드의 범위와 AI 활용 범위를 정리했습니다. 팀 프로젝트 기여율은 역할 분담에 따른 개인 추정치이며 코드 줄 수나 작업 시간으로 측정한 수치가 아닙니다.
 
 프로젝트별 기여 범위와 코드 소유 범위를 다음 기준으로 구분했습니다.
 
@@ -262,8 +262,8 @@
 
 ## 5.2 포트폴리오 내 포함 기준 및 구분
 
-- 본 Repository의 `05_SourceCode/` 폴더는 **지원자가 직접 설계·작성·수정한 Unity C# 클라이언트 코드**만 엄격히 포함하기 위해, 웹 기반 보조 도구인 `Unity QA Companion`의 전체 소스코드는 [별도 GitHub 저장소](https://github.com/jieundino/Unity-QA-Companion)로 분리했습니다.
-- 본 포트폴리오에서는 **게임 클라이언트 개발·QA 과정에서 겪은 반복 병목을 AI 개발 도구와 프롬프트 명세화로 어떻게 해결했는지**를 기술 노트([`03_Technical_Notes/06_UnityQACompanion_AI_Workflow.md`](./03_Technical_Notes/06_UnityQACompanion_AI_Workflow.md))와 실제 동작 데모로 제시합니다.
+- `05_SourceCode/`에는 팀 게임에서 직접 담당한 코드와 AI 코드 생성 도움을 받은 개인 스킬 프로토타입을 구분하여 수록했습니다. 웹 기반 QA 도구인 Unity QA Companion의 코드는 [별도 저장소](https://github.com/jieundino/Unity-QA-Companion)에 있습니다.
+- 이슈 기록에서 테스트 케이스를 만들고 실행 결과와 버그 리포트를 연결하는 과정은 [기술 노트](./03_Technical_Notes/06_UnityQACompanion_AI_Workflow.md)에 정리했습니다. 실제 빌드의 테스트 판정은 사람이 수행합니다.
 
 ## 5.3 담당 작업과 AI 활용
 
@@ -274,7 +274,21 @@
 
 ---
 
-# 6. 전체 기여 범위 요약
+# 6. 읽어볼래 — 서비스 통합
+
+2026.11–12 · 6인 팀 · PM / 데이터 담당
+
+- 도서 키워드 정제, 표준 키워드 200개 선정 및 취향 버튼 매핑
+- 추천 정책 및 API 연동 조율, 통합 테스트 결과 취합
+- Azure VM 디스크 30GiB → 64GiB 확장, Docker 이미지 교체 및 기능 확인
+
+BGE-M3와 LightGBM은 팀 서비스의 기술 구성입니다. 모델 전체의 직접 개발을 주장하지 않으며, 팀 소스코드와 원천 데이터는 수록하지 않았습니다.
+
+[담당 업무와 배포 사례](./03_Technical_Notes/07_Readable_Service_Integration.md)
+
+---
+
+# 7. 전체 기여 범위 요약
 
 | 프로젝트 | 분류 | 개발 형태 | 핵심 담당 영역 | 제출 C# 코드 범위 |
 | --- | --- | --- | --- | --- |
@@ -283,3 +297,4 @@
 | 필연과 우연 | Unity C# Client | 공동개발 | 상태 기반 진행, 퍼즐 입력, 상호작용, SFX 채널 | 담당 파일 선별 |
 | Hey Cheese! | Unity C# Client | 공동개발 | 미니게임 입력, 조건 판정, 상태 피드백 | 담당 파일 선별 |
 | Unity QA Companion | QA Workflow Tool (Web) | 개인 프로젝트 | QA 파이프라인 설계, 프롬프트 명세화, 스키마·예외 검증 | 별도 저장소 분리 ([GitHub](https://github.com/jieundino/Unity-QA-Companion)) |
+| 읽어볼래 | AI 추천 웹 서비스 | 6인 팀 | PM, 데이터 정제, API 연동 확인, 배포 및 통합 검증 | C# 코드 없음 / 기술 문서 |
